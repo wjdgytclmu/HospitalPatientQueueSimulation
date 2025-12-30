@@ -7,7 +7,7 @@
 #define MAXSIZE 100
 #define BSIZE 3
 #define DA 3
-#define DB 2
+#define DB 20
 #define DC 2
 #define error 0
 #define OK 1
